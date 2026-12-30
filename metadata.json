@@ -1,0 +1,6 @@
+{
+  "name": "مالك (MR) — مصمم جرافيك",
+  "description": "بورتفوليو مالك (MR)، مصمم جرافيك متخصص في الهويات البصرية، تصميم المطبوعات، إعلانات السوشيال ميديا، وواجهات المتاجر الإلكترونية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

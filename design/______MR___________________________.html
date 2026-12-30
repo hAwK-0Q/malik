@@ -1,0 +1,729 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مالك (MR) — مصمم جرافيك</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a6bd91af8e8b5bcf===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'purple': '#6C35C9',
+        'on-purple': '#F5F3FA',
+        'lavender': '#B69CFF',
+        'on-lavender': '#1D1A24',
+        'off-white': '#F5F3FA',
+        'on-off-white': '#0B0912',
+        'near-black': '#0B0912',
+        'on-near-black': '#F5F3FA',
+        'primary': '#6C35C9',
+        'on-primary': '#F5F3FA',
+        'primary-deep': '#3F008D',
+        'primary-mid': '#8B58EA',
+        'primary-soft': '#D3BBFF',
+        'secondary': '#B69CFF',
+        'on-secondary': '#1D1A24',
+        'surface': '#0B0912',
+        'on-surface': '#F5F3FA',
+        'surface-container-low': '#1D1A24',
+        'surface-container': '#322F39',
+        'surface-variant': '#332E3D',
+        'on-surface-variant': '#CAC4D2',
+        'surface-light': '#F5F3FA',
+        'on-surface-light': '#0B0912',
+        'surface-light-container': '#EBDDFF',
+        'on-surface-light-container': '#250059',
+        'outline': '#625B6C',
+        'outline-variant': '#332E3D',
+        'success': '#22C55E',
+        'warning': '#F59E0B',
+        'error': '#DF3A33',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section-lg': '112px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-2xl': ['96px', { lineHeight: '1.05', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'display-2xl-mobile': ['32px', { lineHeight: '1.12', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'display-xl': ['72px', { lineHeight: '1.08', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '1.15', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'display-lg': ['56px', { lineHeight: '1.12', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '1.18', letterSpacing: '0em', fontWeight: '700' }],
+        'headline-lg': ['40px', { lineHeight: '1.2', letterSpacing: '0em', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '1.25', letterSpacing: '0em', fontWeight: '700' }],
+        'headline-md': ['32px', { lineHeight: '1.25', letterSpacing: '0em', fontWeight: '600' }],
+        'title-lg': ['24px', { lineHeight: '1.35', letterSpacing: '0em', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '1.4', letterSpacing: '0em', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '1.65', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '1.65', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '1.3', letterSpacing: '0em', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '1.3', letterSpacing: '0em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '1.3', letterSpacing: '0em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '450ms',
+        'scroll-scrub': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'scroll-scrub': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'scroll-scrub': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Hero horizontal light trails animation */
+    @keyframes trailSweep {
+      0% { transform: translateX(35%) scaleX(0.9); opacity: 0.35; }
+      50% { transform: translateX(-15%) scaleX(1.15); opacity: 0.9; }
+      100% { transform: translateX(-65%) scaleX(0.9); opacity: 0.35; }
+    }
+    .light-trail {
+      animation: trailSweep 7s ease-in-out infinite;
+    }
+    .light-trail-delay {
+      animation: trailSweep 9s ease-in-out infinite reverse;
+    }
+
+    /* 3D Curved Gallery Stage */
+    .gallery-stage {
+      perspective: 1400px;
+      transform-style: preserve-3d;
+    }
+    .gallery-track {
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .gallery-card {
+      backface-visibility: hidden;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+    }
+
+    /* Neon Sign Glow */
+    .neon-sign {
+      text-shadow: 0 0 14px rgba(182, 156, 255, 0.75), 0 0 32px rgba(108, 53, 201, 0.85);
+    }
+
+    /* Outro moving purple light fill inside giant name */
+    @keyframes purpleFlow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .giant-light-text {
+      background: linear-gradient(110deg, #3F008D 0%, #6C35C9 28%, #B69CFF 50%, #F5F3FA 56%, #6C35C9 76%, #3F008D 100%);
+      background-size: 240% 240%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: purpleFlow 5.5s ease-in-out infinite;
+    }
+
+    /* Skill pills scatter-to-snap */
+    .skill-pill {
+      transition: transform 0.75s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.6s ease;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .light-trail, .light-trail-delay, .giant-light-text {
+        animation: none !important;
+      }
+      .gallery-track, .gallery-card, .skill-pill {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body overflow-x-hidden selection:bg-purple selection:text-on-purple">
+
+  <!-- Fixed Top Header: Small Logo Top-Right (RTL Start), "القائمة" Button Top-Left (RTL End) -->
+  <header class="fixed top-0 inset-x-0 z-50 px-gutter-lg md:px-gutter-xl py-gutter-md flex items-center justify-between pointer-events-none">
+    <a href="#hero" class="pointer-events-auto inline-flex items-center gap-gutter-sm rounded-md bg-surface/90 p-gutter-xs border border-outline-variant hover:border-lavender transition-colors duration-state-change" aria-label="العودة إلى الرئيسية — مالك MR">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6IIXWhuHI08u-o_K3CAIW0eJ4uwNTOTfE2wNxmlCQVtob2Q312J_9LaFLuePv58F5xRJt1IcukmwdxBDLpGyTn1L8Q3QOY7k5vKhJjEmGm4Zpbuk-JmCsL89uo-FffVUrNWGFCtRY_aWW_Ggp7Xn5PSq_Lbe4aASkaEViBZiv8_TtBDgOOztT24e5fn1wtRAI8NcofC5oJS5BEbUhHDOECdOgL7yjk4ugfmS26vzNQuDWvc1iSGJ7sW4" alt="شعار مالك MR" class="h-10 w-auto object-contain rounded-sm" data-stitch-original-src="9b08b34e08e1d654===../../uploads/image-5e60f9.png">
+    </a>
+
+    <!-- COMPONENT: button-secondary -->
+    <button id="menu-open-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" aria-expanded="false" aria-controls="nav-drawer" class="pointer-events-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:border-lavender focus-visible:outline focus-visible:outline-2 focus-visible:outline-lavender active:scale-95 transition-transform duration-state-change ease-state-change">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+      <span data-design-text-token="label-lg">القائمة</span>
+    </button>
+  </header>
+
+  <!-- Full-Screen RTL Navigation Overlay -->
+  <div id="nav-drawer" hidden class="fixed inset-0 z-50 bg-surface/95 flex flex-col justify-between p-gutter-lg md:p-gutter-xl">
+    <div class="flex items-center justify-between">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6IIXWhuHI08u-o_K3CAIW0eJ4uwNTOTfE2wNxmlCQVtob2Q312J_9LaFLuePv58F5xRJt1IcukmwdxBDLpGyTn1L8Q3QOY7k5vKhJjEmGm4Zpbuk-JmCsL89uo-FffVUrNWGFCtRY_aWW_Ggp7Xn5PSq_Lbe4aASkaEViBZiv8_TtBDgOOztT24e5fn1wtRAI8NcofC5oJS5BEbUhHDOECdOgL7yjk4ugfmS26vzNQuDWvc1iSGJ7sW4" alt="شعار مالك MR" class="h-10 w-auto object-contain rounded-sm" data-stitch-original-src="9b08b34e08e1d654===../../uploads/image-5e60f9.png">
+      <!-- COMPONENT: button-icon -->
+      <button id="menu-close-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="إغلاق القائمة" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-low text-on-surface border border-outline-variant hover:border-lavender focus-visible:outline focus-visible:outline-2 focus-visible:outline-lavender transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <nav aria-label="التنقل الرئيسي" class="flex flex-col gap-gutter-md max-w-2xl mx-auto w-full text-center">
+      <a href="#hero" class="nav-link font-display text-display-lg-mobile md:text-display-lg text-lavender">الرئيسية</a>
+      <a href="../work-gallery/WorkGallery3D.html" class="nav-link font-display text-display-lg-mobile md:text-display-lg text-on-surface hover:text-lavender transition-colors">معرض الأعمال</a>
+      <a href="../about/AboutDesigner.html" class="nav-link font-display text-display-lg-mobile md:text-display-lg text-on-surface hover:text-lavender transition-colors">نبذة عن المصمم</a>
+      <a href="#services" class="nav-link font-display text-display-lg-mobile md:text-display-lg text-on-surface hover:text-lavender transition-colors">الخدمات</a>
+      <a href="#capabilities" class="nav-link font-display text-display-lg-mobile md:text-display-lg text-on-surface hover:text-lavender transition-colors">وش أصمم</a>
+      <a href="#contact" class="nav-link font-display text-display-lg-mobile md:text-display-lg text-on-surface hover:text-lavender transition-colors">ابدأ مشروعك</a>
+    </nav>
+
+    <div class="flex flex-wrap items-center justify-center gap-gutter-lg text-on-surface-variant font-label text-label-md">
+      <a href="https://wa.me/966537737152" target="_blank" rel="noopener noreferrer" dir="ltr" class="hover:text-lavender transition-colors" data-design-text-token="label-md">966537737152</a>
+      <span aria-hidden="true">•</span>
+      <span dir="ltr" data-design-text-token="label-md">@studio_malikgd</span>
+      <span aria-hidden="true">•</span>
+      <span data-design-text-token="label-md">المدينة المنورة، المملكة العربية السعودية</span>
+    </div>
+  </div>
+
+  <main class="min-h-screen w-full">
+
+    <!-- =========================================================
+         SECTION 1: HERO
+         Designer seen from behind facing horizontal purple light trails,
+         floating strip of work thumbnails, split headline, CTA button.
+         ========================================================= -->
+    <section id="hero" class="relative min-h-screen w-full overflow-hidden bg-surface flex flex-col justify-between pt-section-sm pb-gutter-xl">
+      <!-- Backdrop 3D Render -->
+      <div class="absolute inset-0 z-0 pointer-events-none">
+        <img id="hero-bg-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCym7Fnu9qWQS7rNkRkzl7caVfJfGZuKCXDzKL0Gs1wiA2pL1TodlrfjiK2bIZy22kzqQZZEhaTIpsrc9oifqggMmuKby-KcSwBaPzNX92NSXXNvCxfWXHKQpGV9Akc6F3Dit9jaT4pypKG3O9kYqbWPkRFAdGfK4LNfHbzNE5S0z6qQIlFXQYRKJijtlcnZVhM796Z_6f-qYG900IGO96nJjV994ylxIdJ6RNTBLlIvJQ5O-t47WINAINVCjykPL82qIh8GPSquyhA" alt="مصمم ثلاثي الأبعاد يقف أمام خطوط ضوئية بنفسجية متحركة" class="w-full h-full object-cover object-center opacity-90" data-stitch-original-src="407779905d3745c2===../../images/hero_designer_trails_short_hair.jpg">
+        <!-- Scrim for guaranteed text contrast -->
+        <div class="absolute inset-0 bg-gradient-to-b from-surface/80 via-surface/65 to-surface"></div>
+        <!-- Animated Horizontal Motion-Blurred Light Trails -->
+        <div class="light-trail absolute top-1/3 inset-x-0 h-2 bg-gradient-to-l from-transparent via-lavender/60 to-transparent blur-md"></div>
+        <div class="light-trail-delay absolute top-1/2 inset-x-0 h-3 bg-gradient-to-l from-transparent via-purple/70 to-transparent blur-lg"></div>
+      </div>
+
+      <!-- Center Split Headline + CTA -->
+      <div class="relative z-10 flex-1 max-w-7xl w-full mx-auto px-gutter-lg md:px-gutter-xl flex flex-col justify-center gap-gutter-xl py-section-sm">
+        <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-gutter-lg">
+          <!-- Right side (RTL col 1-5) -->
+          <div class="md:col-span-5 text-center md:text-right">
+            <h1 class="font-display text-display-2xl-mobile md:text-display-2xl text-on-surface text-balance leading-none">
+              <span data-design-text-token="display-2xl">خلّ تصميمك</span>
+            </h1>
+          </div>
+
+          <!-- Center breathing space for the designer silhouette -->
+          <div class="hidden md:block md:col-span-2"></div>
+
+          <!-- Left side (RTL col 8-12) -->
+          <div class="md:col-span-5 text-center md:text-left">
+            <p class="font-display text-display-2xl-mobile md:text-display-2xl text-on-surface text-balance leading-none">
+              <span data-design-text-token="display-2xl">يوقّفهم</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Primary Action -->
+        <div class="flex justify-center pt-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-purple text-on-purple font-label text-label-lg hover:bg-primary-mid focus-visible:outline focus-visible:outline-2 focus-visible:outline-lavender active:scale-95 transition-transform duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">ابدأ مشروعك</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Floating Strip of Work Thumbnails -->
+      <div class="relative z-10 w-full overflow-hidden pt-gutter-md">
+        <div id="hero-strip" class="flex items-center justify-center gap-gutter-md md:gap-gutter-lg px-gutter-lg transition-transform duration-scroll-scrub ease-scroll-scrub" style="transform: translateX(0px);">
+          <a href="#work" class="shrink-0 w-36 md:w-52 rounded-md overflow-hidden border border-outline-variant bg-surface-container-low hover:border-lavender transition-colors">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDvLLHrFkIR0a-Ahsp1DuEGW4vS-Kuw2baesKQaJr-QFHVqqZZnuSPwrHfpZGEBJxjf24Xg273TQJZ5hn-Ux4zJNTcmgqYEYJmrRYkz5vbPEEXklR-lsfq7JGUUmz80TQF5VXIbMLHsZSILnHot4ikF_z0o0jfZ5GvozN-EjVh3JA5PiJ7zUPfBvtqX-xJXo0MPvJlr5-dn7g0m93r-b3IbG-uaPnA7ddTPCtHQ6WbHTlzjEBxffcza6NuKbg" alt="شعار مالك MA ثلاثي الأبعاد — النسخة الداكنة" class="w-full h-20 md:h-28 object-cover" data-stitch-original-src="371b628df21101d6===../../images/malik_ma_logo_1_3d.jpg">
+          </a>
+          <a href="#work" class="shrink-0 w-36 md:w-52 rounded-md overflow-hidden border border-outline-variant bg-surface-container-low hover:border-lavender transition-colors">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNjMtVs3th-SNVxa9DdyS8d9tFpkZNLOTx_7wQvN1QSuRlKFn5AvYEDIVRjudjzpt6WfzKe74HabhULCUlYy3sDXQc9qFJJNM_LVP__9E49S6HrkM89UUb9mBD3Xqh-Xrbhuy6ryA-me2wimdOKQbzRYBGkGLTgM75tnD0TB3Z78b_yq3szgPgUfG8CzfYy8-ihzLAUPyCL7EUkOUZFaHTTUtytEPcpu_64gvQf3GsTpnR-uL4M5CKmRrX8A" alt="شعار مالك MA ثلاثي الأبعاد — النسخة الزجاجية والمعدنية" class="w-full h-20 md:h-28 object-cover" data-stitch-original-src="eb79f0402f1fde00===../../images/malik_ma_logo_2_3d.jpg">
+          </a>
+          <a href="#work" class="shrink-0 w-36 md:w-52 rounded-md overflow-hidden border border-outline-variant bg-surface-container-low hover:border-lavender transition-colors">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAOzWqAG3PtIhcvLCqVPrfpAPW0ZlSLDX_JzzTi0nPL5mLcFww_ipuDPNCDAwfiaBlsB9Jym12F2DH4o1cgMaqH_FTRYFJ1TOty9OW-IAjWd2rCI5EEX-6XoG3KbnlxomirhdAhnvu898GHFi4o1lhTjp--c9dBOvZiHPZURBlDEZ4AS4hb5ENK0U9qRPyHO7ugz0tmxeaybxcvYLUz-fJHcRiuEWpK0ItwBis7eN70Hl-dUh9qhyrG6fkpNw" alt="شعار مالك MA ثلاثي الأبعاد — على خلفية حجرية" class="w-full h-20 md:h-28 object-cover" data-stitch-original-src="67888d24c4cd9966===../../images/malik_ma_logo_3_3d.jpg">
+          </a>
+          <a href="#work" class="shrink-0 w-36 md:w-52 rounded-md overflow-hidden border border-outline-variant bg-surface-container-low hover:border-lavender transition-colors">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDF8LWBxAcW4LznMFk--tURaxOsO-kF6ZWICg3vRpCdoUAZujSXZmQvTMu06PLHEGH7droiTWnauyCYnsbO6HQjaKCFB74aNIVlk5h8UoNIeQjsCfqo18zF9NJv-FwpxoxWUvrBpG9v-UMQlVW2shlLlncsA1kXS5CkI_j61SFants-SCeczoeJbf1KPHhG5a3hRxRyXXexS6TZdeKRbWVv-SaNuUOvcz3AAiCocmGzXYTYGrb1gQ1fBQaDVg" alt="شعار مالك MA ثلاثي الأبعاد — النسخة البيضاء بإضاءة بنفسجية" class="w-full h-20 md:h-28 object-cover" data-stitch-original-src="143cf4ce37a0d5a2===../../images/malik_ma_logo_4_3d.jpg">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: WORK GALLERY
+         Dark curved 3D room with project screens rotating horizontally on scroll,
+         project name in huge type at the bottom.
+         ========================================================= -->
+    <section id="work" class="relative w-full bg-surface py-section-lg overflow-hidden border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-lavender" data-design-text-token="label-md">معرض الأعمال</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">أعمال مختارة</h2>
+          </div>
+
+          <!-- Interactive Controls & Full Gallery Link -->
+          <div class="flex items-center gap-gutter-sm">
+            <a href="../work-gallery/WorkGallery3D.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-md hover:border-lavender transition-colors">
+              <span data-design-text-token="label-md">عرض كل الأعمال</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </a>
+            <button id="gallery-prev" type="button" aria-label="المشروع السابق" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-low text-on-surface border border-outline-variant hover:border-lavender transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+            <button id="gallery-next" type="button" aria-label="المشروع التالي" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-surface-container-low text-on-surface border border-outline-variant hover:border-lavender transition-colors">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Dark Curved 3D Room Stage -->
+        <div class="gallery-stage relative w-full py-gutter-xl rounded-xl bg-surface-container-low border border-outline-variant overflow-hidden">
+          <!-- Subtle curved room ambient floor glow -->
+          <div class="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-purple/25 to-transparent"></div>
+
+          <div id="gallery-track" class="gallery-track flex items-center justify-center gap-gutter-md md:gap-gutter-lg px-gutter-md">
+            <!-- Project Screen 1 -->
+            <article data-project-index="0" data-project-name="حملة مقاضيك (LFAA)" data-project-category="تصميم إعلانات السوشيال ميديا" class="gallery-card shrink-0 w-48 sm:w-56 md:w-60 rounded-lg bg-surface border border-outline-variant overflow-hidden cursor-pointer opacity-75" style="transform: perspective(1200px) rotateY(14deg) translateZ(-40px) scale(0.88); opacity: 0.62;">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCVgILUbjHl6V3pjui29-yGLsdtb05JjY00Fn0vYkUfGWveCTyOd5pZrB46PsESKz_OK-I0txWZZVr-_VfGxFblyL8u4mxzdMTMQTB4NkrR2oxENX5MD4XXgAh9SEK20ikJ7JcWNzyIHu1701YYiODrKgy9RQgTevlrr5AEDGRfr1iqJyIg7E-jEPAsOZDj2zp0damtZ1-PZilQsLXrJrOhNrqrRkWsleBNn_myissNDSpEdZSBqDhdpE" alt="تصميم إعلان مقاضيك على اختيارك — تطبيق لفّة LFAA" class="w-full aspect-[5/7] object-cover" data-stitch-original-src="8cac49aa8b12f3e3===../../uploads/unnamed-webp_0b32c348-recovered-f8af14.jpg">
+            </article>
+
+            <!-- Project Screen 2 (Center/Active Logo) -->
+            <article data-project-index="1" data-project-name="هوية لفّة" data-project-category="تصميم الهوية البصرية" class="gallery-card shrink-0 w-48 sm:w-56 md:w-60 rounded-lg bg-surface border border-lavender/50 overflow-hidden cursor-pointer border-lavender" style="transform: perspective(1200px) rotateY(0deg) translateZ(36px) scale(1.04); opacity: 1;">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkKRIkQwwzMz-zga6JQE6NljC9tNZ12xehFEf1YQv36NG8L-cEZJXCH12XFyPhPbgvOL--I8nujoPoJhMAxxrTJRi9CmMjdONsGn5VyVduOic02SdeHuf6CNLi7vKxjSHAtJPZhWyVuy4qKDwRuzIN9IZ0thj4QlKQxzWRk6Zw29ghqbrjcA2-Mo47HKbskTt6h_Kjh2eB09Awjeb8q9beFQcAaCEeBpIkwG0Za498Q-3sAQkAcwpaNJE" alt="شعار وهوية تطبيق لفّة LFAA" class="w-full aspect-square object-cover" data-stitch-original-src="1ae4a1b788aaa3c4===../../uploads/image_36bf3c-d1492d.png">
+            </article>
+
+            <!-- Project Screen 3 -->
+            <article data-project-index="2" data-project-name="هوية لفّة (LFAA)" data-project-category="تصميم إعلانات السوشيال ميديا" class="gallery-card shrink-0 w-48 sm:w-56 md:w-60 rounded-lg bg-surface border border-outline-variant overflow-hidden cursor-pointer opacity-75" style="transform: perspective(1200px) rotateY(-14deg) translateZ(-40px) scale(0.88); opacity: 0.62;">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxk8xqU5KvcfelVhFn0BHVnP1-SPtplZeyNKg6TvDICg2e6RjoMcnfI6TGZhW3Qt5aEJuNsv6Alq79nnNqCegqNtJh-ByIr8Uibg4f0T8Qh0HEmWoXebc-J8UsZaGw1QheE708F9bSvYOl_lbHOwGavA3w8wD10JUgtoDJIXgUs0X2ovYWFaOMhBGkumXQQMzHFet6BqHfVXgWWrJgyMh3bSVud4CF2zNXDEZsFW7BSYz_qLMtWa0AQg" alt="تصميم إعلان تطبيق لفّة LFAA" class="w-full aspect-[5/7] object-cover" data-stitch-original-src="5a79eba0f0713af4===../../uploads/unnamed-webp_13661183_2k-recovered-d11652.jpg">
+            </article>
+
+            <!-- Project Screen 4 -->
+            <article data-project-index="3" data-project-name="عروض لفّة (LFAA)" data-project-category="تصاميم ثلاثية الأبعاد وإعلانات" class="gallery-card shrink-0 w-48 sm:w-56 md:w-60 rounded-lg bg-surface border overflow-hidden cursor-pointer opacity-75 border-outline-variant" style="transform: perspective(1200px) rotateY(-28deg) translateZ(-40px) scale(0.88); opacity: 0.62;">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOuIy9HucFqbUNl7SFbc8irWzlOdb-VpbljZYslvt9M9Yv5QcJdN9UQFivmr-rSmtDExkTe-J6MXi2-GX5TdH_xZScRqdWNTBfYt6PdjCABj9iNtgjMTszceSOczQypRI3TYiFkvCXmZAA_d9CKkiXlcZC814vrbmZ6jPCbpk3o3wSj-FNV7_dI8S1qe6zijBQj3w6xa2ssGU2DbwncVFZl9eCumK76VgGkOn5Of5eG-bLwLrzUViytsCbFFoy9zj9uhG_9gcGA5u8iVneUl5JQdRhCOhj5L1N" alt="تصميم ثلاثي الأبعاد لإعلان زورنا وشوف عروضنا — تطبيق لفّة LFAA" class="w-full aspect-[4/5] object-cover" data-stitch-original-src="d3969d6625d7f8f0===../../uploads/gemini_generated_image_f3dea70a0645b548-74cae6.jpg">
+            </article>
+          </div>
+
+          <!-- Active Project Name in Huge Type at the Bottom -->
+          <div class="relative z-10 mt-gutter-xl px-gutter-lg text-center flex flex-col items-center gap-gutter-xs">
+            <span id="active-project-category" class="font-label text-label-md text-lavender" data-design-text-token="label-md">تصميم الهوية البصرية</span>
+            <h3 id="active-project-title" class="font-display text-display-xl-mobile md:text-display-xl text-on-surface" data-design-text-token="display-xl">هوية لفّة</h3>
+          </div>
+
+          <!-- Wide 16:9 Brand Identity Presentation Board -->
+          <div class="relative z-10 mt-gutter-xl px-gutter-lg">
+            <div class="max-w-4xl mx-auto rounded-lg overflow-hidden border border-lavender/40 bg-surface">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDW3BdcAYcet51DatTDeaSVyYc2lBG_-xdaxhSPkPbmNHXIxBJbDgDzjsQCwrqzjfy_V-68QI10bXydICw0Vs-W34s_xRdRhY6lD-RnD7ns6VZBYiK3kDNgLE5HIt2JL113_Y2qgyBVTt0tC5Ccw7GQgwhWc2CIBIhOZz33kgp3pJhRgzb7oWKSifhJcDlKjAWybVDXZ5ks9TKaRGN1RiNgzLdJ7t0_bjihVZ2-_ZpU4qKzFgvnSbnN8WFACSfY9xOO0QuFUoo_6yIdoxf8tP4IK9-pCb2x5c9ssA" alt="لوحة نظام الهوية البصرية لتطبيق لفّة LFAA" class="w-full aspect-video object-cover" data-stitch-original-src="1ac939814ca21ea8===../../uploads/brand_identity_presentation_boar-_5aceb2-d65da5.jpg">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: ABOUT
+         Stylized 3D character at a desk with a monitor, purple rim light,
+         neon sign "خيال بأبعاد ثلاثية", text "أنا مالك، مصمم جرافيك ثلاثي الأبعاد".
+         ========================================================= -->
+    <section id="about" class="relative w-full bg-surface py-section-lg overflow-hidden border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+        <!-- Character + Desk/Monitor + Neon Sign Stage -->
+        <div class="lg:col-span-6 flex flex-col items-center gap-gutter-lg">
+          <!-- Neon Sign -->
+          <div class="px-gutter-lg py-gutter-sm rounded-full border border-lavender bg-surface-container-low">
+            <p class="neon-sign font-headline text-title-lg text-lavender" data-design-text-token="title-lg">إبداع بصري متكامل</p>
+          </div>
+
+          <!-- 3D Character Frame with Purple Rim Light & Stylized Desk/Monitor -->
+          <div class="relative w-full max-w-md rounded-xl bg-surface-container-low border border-purple/60 p-gutter-md overflow-hidden">
+            <div class="relative rounded-lg overflow-hidden bg-surface">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBXQPy2CWTutOwm5q7stmoFFhd_xYNk2TidTbsMTAhb74Nkd_GzGav742Z8ZzejUGbsxB-D0lLiLjsISJtz_qVJ6h75wD7hy3iwD2CPh_nUwAs5SpCqBuqz7yplb1Eg_hTp_o1bBuzqpPOZediBLwrktWWNx0eRevXeTksGg-NnqNP3xw_whpNBmA1Ywz_XYAUNKLgFoE7yut_PE9L5r_-LtdkjxDpUn-CnPM4GB55scdi9Lf7vAtIPLTY" alt="شخصية مالك ثلاثية الأبعاد" class="w-full h-96 object-cover object-top" data-stitch-original-src="3d4e917e32bdf675===../../uploads/1-7ea184.png">
+              <!-- Stylized Desk & Monitor Foreground Bar -->
+              <div class="absolute inset-x-0 bottom-0 bg-surface-container/95 border-t border-lavender/40 px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-lavender text-title-lg" aria-hidden="true">desktop_windows</span>
+                  <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">استوديو التصميم الإبداعي</span>
+                </div>
+                <span class="font-label text-label-sm text-lavender" data-design-text-token="label-sm">MR STUDIO</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- About Copy -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg text-right">
+          <span class="font-label text-label-md text-lavender" data-design-text-token="label-md">عن المصمم</span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+            أنا مالك، مصمم جرافيك
+          </h2>
+          <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            متخصص في تصميم الهويات البصرية والمطبوعات وإبداعات السوشيال ميديا وواجهات المتاجر الإلكترونية، حيث أحول الأفكار إلى تصاميم متكاملة تجمع بين وضوح الرسالة وجاذبية الحضور الرقمي والمطبوع.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <a href="../about/AboutDesigner.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-purple text-on-purple font-label text-label-lg hover:bg-primary-mid transition-colors">
+              <span data-design-text-token="label-lg">نبذة عن المصمم</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+            </a>
+            <a href="#services" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:border-lavender transition-colors">
+              <span data-design-text-token="label-lg">استعرض الخدمات</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: SERVICES
+         Light background (#F5F3FA), thick ribbon lines in shades of purple
+         that flow and bend down the page connecting the 4 services.
+         ========================================================= -->
+    <section id="services" class="relative w-full bg-surface-light text-on-surface-light py-section-lg overflow-hidden">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl relative">
+        <div class="text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-purple" data-design-text-token="label-md">الخدمات</span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface-light text-balance" data-design-text-token="display-lg">كيف أرفع مستوى مشروعك</h2>
+        </div>
+
+        <!-- Flowing & Bending Purple Ribbons SVG (Desktop & Mobile) -->
+        <div class="relative py-gutter-lg">
+          <svg id="services-ribbon-svg" viewBox="0 0 800 900" fill="none" preserveAspectRatio="none" aria-hidden="true" class="hidden md:block absolute inset-0 w-full h-full pointer-events-none">
+            <path id="ribbon-path-1" d="M 650 30 C 650 200, 150 180, 150 340 C 150 500, 650 480, 650 640 C 650 780, 200 780, 200 880" stroke="#6C35C9" stroke-width="26" stroke-linecap="round" data-len="1778.97998046875" style="stroke-dasharray: 1778.98; stroke-dashoffset: 0;"></path>
+            <path id="ribbon-path-2" d="M 675 30 C 675 200, 175 180, 175 340 C 175 500, 675 480, 675 640 C 675 780, 225 780, 225 880" stroke="#B69CFF" stroke-width="14" stroke-linecap="round" data-len="1778.979736328125" style="stroke-dasharray: 1778.98; stroke-dashoffset: 0;"></path>
+            <path id="ribbon-path-3" d="M 625 30 C 625 200, 125 180, 125 340 C 125 500, 625 480, 625 640 C 625 780, 175 780, 175 880" stroke="#3F008D" stroke-width="10" stroke-linecap="round" data-len="1778.9801025390625" style="stroke-dasharray: 1778.98; stroke-dashoffset: 0;"></path>
+          </svg>
+
+          <!-- Staggered 4 Services Connected by the Ribbons -->
+          <div class="relative z-10 flex flex-col gap-gutter-xl md:gap-section-sm">
+            <!-- Service 1 -->
+            <div class="md:w-1/2 md:self-start">
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-surface-light p-gutter-xl border-2 border-purple flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-purple" data-design-text-token="label-md">01</span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface-light" data-design-text-token="headline-lg">الهوية البصرية</h3>
+                <p class="font-body text-body-md text-on-surface-light" data-design-text-token="body-md">بناء هويات بصرية متكاملة وجريئة تمنح علامتك حضوراً فورياً ومختلفاً.</p>
+              </article>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="md:w-1/2 md:self-end">
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-surface-light-container p-gutter-xl border-2 border-primary-mid flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-on-surface-light-container" data-design-text-token="label-md">02</span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface-light-container" data-design-text-token="headline-lg">تصميم المطبوعات</h3>
+                <p class="font-body text-body-md text-on-surface-light-container" data-design-text-token="body-md">تصميم الكتيبات، البروشورات، العبوات، وكافة المواد المطبوعة بدقة جاهزة للإنتاج.</p>
+              </article>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="md:w-1/2 md:self-start">
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-surface-light p-gutter-xl border-2 border-purple flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-purple" data-design-text-token="label-md">03</span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface-light" data-design-text-token="headline-lg">تصاميم السوشيال ميديا</h3>
+                <p class="font-body text-body-md text-on-surface-light" data-design-text-token="body-md">محتوى بصري خاطف للأنظار يوقف التمرير ويرفع التفاعل عبر المنصات.</p>
+              </article>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="md:w-1/2 md:self-end">
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-surface-light-container p-gutter-xl border-2 border-primary-deep flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-on-surface-light-container" data-design-text-token="label-md">04</span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface-light-container" data-design-text-token="headline-lg">واجهات المتاجر</h3>
+                <p class="font-body text-body-md text-on-surface-light-container" data-design-text-token="body-md">تصميم واجهات متاجر إلكترونية عصرية وتجارب تسوق واضحة ترفع المبيعات.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: "وش أصمم"
+         Scattered pill tags that fly in, then snap into four columns.
+         ========================================================= -->
+    <section id="capabilities" class="relative w-full bg-surface py-section-lg overflow-hidden">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="text-center flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-lavender" data-design-text-token="label-md">التخصصات والمهارات</span>
+          <h2 class="font-display text-display-xl-mobile md:text-display-xl text-on-surface" data-design-text-token="display-xl">وش أصمم</h2>
+        </div>
+
+        <!-- 4 Columns Grid of Pill Tags -->
+        <div id="skills-grid" class="grid grid-cols-2 md:grid-cols-4 items-center gap-gutter-md md:gap-gutter-lg">
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="skill-pill px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:bg-purple hover:border-purple transition-colors" style="transform: translate3d(0px, 0px, 0px) rotate(0deg);">
+            <span data-design-text-token="label-lg">هوية بصرية</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="skill-pill px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:bg-purple hover:border-purple transition-colors" style="transform: translate3d(0px, 0px, 0px) rotate(0deg);">
+            <span data-design-text-token="label-lg">تصميم الشعارات</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="skill-pill px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:bg-purple hover:border-purple transition-colors" style="transform: translate3d(0px, 0px, 0px) rotate(0deg);">
+            <span data-design-text-token="label-lg">تصميم المطبوعات</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="skill-pill px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:bg-purple hover:border-purple transition-colors" style="transform: translate3d(0px, 0px, 0px) rotate(0deg);">
+            <span data-design-text-token="label-lg">إعلانات سوشيال</span>
+          </button>
+
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="skill-pill px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:bg-purple hover:border-purple transition-colors" style="transform: translate3d(0px, 0px, 0px) rotate(0deg);">
+            <span data-design-text-token="label-lg">واجهات المتاجر</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="skill-pill px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:bg-purple hover:border-purple transition-colors" style="transform: translate3d(0px, 0px, 0px) rotate(0deg);">
+            <span data-design-text-token="label-lg">تغليف المنتجات</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="skill-pill px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:bg-purple hover:border-purple transition-colors" style="transform: translate3d(0px, 0px, 0px) rotate(0deg);">
+            <span data-design-text-token="label-lg">بروشورات وكتيبات</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="skill-pill px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:bg-purple hover:border-purple transition-colors" style="transform: translate3d(0px, 0px, 0px) rotate(0deg);">
+            <span data-design-text-token="label-lg">بوسترات إعلانية</span>
+          </button>
+
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="skill-pill px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:bg-purple hover:border-purple transition-colors" style="transform: translate3d(0px, 0px, 0px) rotate(0deg);">
+            <span data-design-text-token="label-lg">دليل الهوية</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="skill-pill px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:bg-purple hover:border-purple transition-colors" style="transform: translate3d(0px, 0px, 0px) rotate(0deg);">
+            <span data-design-text-token="label-lg">حملات تسويقية</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="skill-pill px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:bg-purple hover:border-purple transition-colors" style="transform: translate3d(0px, 0px, 0px) rotate(0deg);">
+            <span data-design-text-token="label-lg">بنرات المتاجر</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="skill-pill px-gutter-lg py-gutter-md rounded-full bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg hover:bg-purple hover:border-purple transition-colors" style="transform: translate3d(0px, 0px, 0px) rotate(0deg);">
+            <span data-design-text-token="label-lg">إخراج المنتجات</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: OUTRO
+         Giant "مالك" filled with moving purple light,
+         then a solid purple screen with the logo and contact details.
+         ========================================================= -->
+    <section id="contact" class="w-full">
+      <!-- Giant "مالك" with moving purple light -->
+      <div class="w-full bg-surface py-section-lg px-gutter-lg text-center border-t border-outline-variant overflow-hidden">
+        <p class="font-label text-label-md text-lavender mb-gutter-md" data-design-text-token="label-md">جاهز لصناعة شيء استثنائي؟</p>
+        <div class="py-gutter-md">
+          <span class="giant-light-text font-display text-display-2xl-mobile md:text-display-2xl inline-block md:scale-125" data-design-text-token="display-2xl">مالك</span>
+        </div>
+      </div>
+
+      <!-- Solid Purple Screen with Attached Logo & Contact Details -->
+      <footer class="w-full bg-purple text-on-purple py-section-lg px-gutter-lg md:px-gutter-xl">
+        <div class="max-w-5xl mx-auto flex flex-col items-center text-center gap-gutter-xl">
+          <!-- Attached Logo preserved exactly as it is inside a crisp dark medallion -->
+          <div class="rounded-xl bg-surface p-gutter-md border border-lavender/40">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD6IIXWhuHI08u-o_K3CAIW0eJ4uwNTOTfE2wNxmlCQVtob2Q312J_9LaFLuePv58F5xRJt1IcukmwdxBDLpGyTn1L8Q3QOY7k5vKhJjEmGm4Zpbuk-JmCsL89uo-FffVUrNWGFCtRY_aWW_Ggp7Xn5PSq_Lbe4aASkaEViBZiv8_TtBDgOOztT24e5fn1wtRAI8NcofC5oJS5BEbUhHDOECdOgL7yjk4ugfmS26vzNQuDWvc1iSGJ7sW4" alt="شعار مالك MR" class="h-16 md:h-20 w-auto object-contain" data-stitch-original-src="9b08b34e08e1d654===../../uploads/image-5e60f9.png">
+          </div>
+
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-purple text-balance" data-design-text-token="display-lg">
+            خلّنا نبني مشروعك القادم
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg w-full pt-gutter-md border-t border-on-purple/25">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-on-purple/85" data-design-text-token="label-sm">واتساب</span>
+              <a href="https://wa.me/966537737152" target="_blank" rel="noopener noreferrer" dir="ltr" class="font-title text-title-md text-on-purple hover:underline" data-design-text-token="title-md">966537737152</a>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-on-purple/85" data-design-text-token="label-sm">التواصل الاجتماعي</span>
+              <div class="flex flex-col gap-gutter-xs items-center">
+                <a href="https://instagram.com/studio_malikgd" target="_blank" rel="noopener noreferrer" dir="ltr" class="font-title text-title-md text-on-purple hover:underline" data-design-text-token="title-md">Insta / studio_malikgd</a>
+                <a href="https://x.com/studio_malikgd" target="_blank" rel="noopener noreferrer" dir="ltr" class="font-title text-title-md text-on-purple hover:underline" data-design-text-token="title-md">X / studio_malikgd</a>
+                <a href="https://tiktok.com/@malik.gd1" target="_blank" rel="noopener noreferrer" dir="ltr" class="font-title text-title-md text-on-purple hover:underline" data-design-text-token="title-md">TikTok / malik.gd1</a>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-on-purple/85" data-design-text-token="label-sm">الموقع</span>
+              <span class="font-title text-title-md text-on-purple" data-design-text-token="title-md">المدينة المنورة، السعودية</span>
+            </div>
+          </div>
+
+          <p class="font-body text-label-md text-on-purple/90 pt-gutter-md" data-design-text-token="label-md">
+            © 2026 مالك (MR) — جميع الحقوق محفوظة
+          </p>
+        </div>
+      </footer>
+    </section>
+
+  </main>
+
+  <script>
+    // Navigation Drawer Toggle
+    const menuOpenBtn = document.getElementById('menu-open-btn');
+    const menuCloseBtn = document.getElementById('menu-close-btn');
+    const navDrawer = document.getElementById('nav-drawer');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    function setDrawerOpen(open) {
+      navDrawer.hidden = !open;
+      menuOpenBtn.setAttribute('aria-expanded', String(open));
+    }
+    menuOpenBtn.addEventListener('click', () => setDrawerOpen(true));
+    menuCloseBtn.addEventListener('click', () => setDrawerOpen(false));
+    navLinks.forEach((link) => link.addEventListener('click', () => setDrawerOpen(false)));
+
+    // 3D Curved Gallery State & Controls
+    const galleryCards = Array.from(document.querySelectorAll('.gallery-card'));
+    const activeTitleEl = document.getElementById('active-project-title');
+    const activeCategoryEl = document.getElementById('active-project-category');
+    const prevBtn = document.getElementById('gallery-prev');
+    const nextBtn = document.getElementById('gallery-next');
+    let activeIdx = 0;
+
+    function updateGallery(idx) {
+      activeIdx = (idx + galleryCards.length) % galleryCards.length;
+      galleryCards.forEach((card, i) => {
+        const offset = i - activeIdx;
+        const rotateY = offset * -14;
+        const translateZ = i === activeIdx ? 36 : -40;
+        const scale = i === activeIdx ? 1.04 : 0.88;
+        card.style.transform = `perspective(1200px) rotateY(${rotateY}deg) translateZ(${translateZ}px) scale(${scale})`;
+        card.style.opacity = i === activeIdx ? '1' : '0.62';
+        card.classList.toggle('border-lavender', i === activeIdx);
+        card.classList.toggle('border-outline-variant', i !== activeIdx);
+      });
+      const current = galleryCards[activeIdx];
+      activeTitleEl.textContent = current.dataset.projectName || '';
+      activeCategoryEl.textContent = current.dataset.projectCategory || '';
+    }
+
+    galleryCards.forEach((card, i) => {
+      card.addEventListener('click', () => updateGallery(i));
+    });
+    prevBtn.addEventListener('click', () => updateGallery(activeIdx - 1));
+    nextBtn.addEventListener('click', () => updateGallery(activeIdx + 1));
+    updateGallery(1);
+
+    // Scroll-Driven Transitions (Hero strip parallax, 3D gallery scroll rotation, SVG ribbon draw, Skills scatter->snap)
+    const heroStrip = document.getElementById('hero-strip');
+    const workSection = document.getElementById('work');
+    const skillsSection = document.getElementById('capabilities');
+    const skillPills = Array.from(document.querySelectorAll('.skill-pill'));
+    const ribbonPaths = ['ribbon-path-1', 'ribbon-path-2', 'ribbon-path-3']
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+
+    ribbonPaths.forEach((p) => {
+      const len = p.getTotalLength ? p.getTotalLength() : 1600;
+      p.style.strokeDasharray = `${len}`;
+      p.dataset.len = String(len);
+    });
+
+    const scatterOffsets = [
+      { x: 48, y: -36, r: -8 },
+      { x: -32, y: -48, r: 6 },
+      { x: 54, y: 24, r: 9 },
+      { x: -44, y: 32, r: -7 },
+      { x: 28, y: 44, r: 5 },
+      { x: -50, y: -20, r: -9 },
+      { x: 40, y: -28, r: 7 },
+      { x: -24, y: 40, r: -5 },
+      { x: 36, y: 30, r: 8 },
+      { x: -46, y: -32, r: -6 },
+      { x: 22, y: -42, r: 4 },
+      { x: -30, y: 28, r: -8 },
+    ];
+
+    function handleScroll() {
+      const scrollY = window.scrollY || 0;
+      const vh = window.innerHeight || 900;
+
+      // 1. Hero floating strip parallax
+      if (heroStrip) {
+        const shift = Math.min(scrollY * 0.14, 120);
+        heroStrip.style.transform = `translateX(${shift}px)`;
+      }
+
+      // 2. Work gallery horizontal rotation on scroll when section is in view
+      if (workSection) {
+        const rect = workSection.getBoundingClientRect();
+        if (rect.top < vh * 0.7 && rect.bottom > vh * 0.2) {
+          const progress = Math.max(0, Math.min(1, (vh * 0.7 - rect.top) / (rect.height + vh * 0.3)));
+          const scrollIdx = Math.min(galleryCards.length - 1, Math.floor(progress * galleryCards.length));
+          if (scrollIdx !== activeIdx) {
+            updateGallery(scrollIdx);
+          }
+        }
+      }
+
+      // 3. Services SVG ribbon draw on scroll
+      const servicesEl = document.getElementById('services');
+      if (servicesEl) {
+        const sRect = servicesEl.getBoundingClientRect();
+        const sProg = Math.max(0.25, Math.min(1, (vh - sRect.top) / (sRect.height + vh * 0.2)));
+        ribbonPaths.forEach((p) => {
+          const len = Number(p.dataset.len || 1600);
+          p.style.strokeDashoffset = String(len * (1 - sProg));
+        });
+      }
+
+      // 4. "وش أصمم" scattered pills fly in and snap into 4 columns on scroll
+      if (skillsSection) {
+        if (scrollY === 0) {
+          skillPills.forEach((pill) => {
+            pill.style.transform = 'translate3d(0px, 0px, 0px) rotate(0deg)';
+          });
+        } else {
+          const kRect = skillsSection.getBoundingClientRect();
+          const snapProgress = Math.max(0, Math.min(1, (vh * 0.9 - kRect.top) / (vh * 0.45)));
+          const scatterAmount = 1 - snapProgress;
+          skillPills.forEach((pill, i) => {
+            const off = scatterOffsets[i % scatterOffsets.length];
+            const tx = (off.x * scatterAmount).toFixed(1);
+            const ty = (off.y * scatterAmount).toFixed(1);
+            const rot = (off.r * scatterAmount).toFixed(1);
+            pill.style.transform = `translate3d(${tx}px, ${ty}px, 0) rotate(${rot}deg)`;
+          });
+        }
+      }
+    }
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+  </script>
+
+
+<div data-snapdom-internal id="snapdom-sandbox" data-snapdom-sandbox="true" aria-hidden="true" style="position: absolute; left: -9999px; top: -9999px; width: 0px; height: 0px; overflow: hidden;"></div><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>

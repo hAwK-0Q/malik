@@ -1,0 +1,257 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Surface Colors */
+  --color-purple: #6C35C9;
+  --color-on-purple: #F5F3FA;
+  --color-lavender: #B69CFF;
+  --color-on-lavender: #1D1A24;
+  --color-off-white: #F5F3FA;
+  --color-on-off-white: #0B0912;
+  --color-near-black: #0B0912;
+  --color-on-near-black: #F5F3FA;
+
+  --color-primary: #6C35C9;
+  --color-on-primary: #F5F3FA;
+  --color-primary-deep: #3F008D;
+  --color-primary-mid: #8B58EA;
+  --color-primary-soft: #D3BBFF;
+  --color-secondary: #B69CFF;
+  --color-on-secondary: #1D1A24;
+
+  --color-surface: #0B0912;
+  --color-on-surface: #F5F3FA;
+  --color-surface-container-low: #1D1A24;
+  --color-surface-container: #322F39;
+  --color-surface-variant: #332E3D;
+  --color-on-surface-variant: #CAC4D2;
+
+  --color-surface-light: #F5F3FA;
+  --color-on-surface-light: #0B0912;
+  --color-surface-light-container: #EBDDFF;
+  --color-on-surface-light-container: #250059;
+
+  --color-outline: #625B6C;
+  --color-outline-variant: #332E3D;
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-error: #DF3A33;
+
+  /* Border Radii */
+  --radius-sm: 6px;
+  --radius-DEFAULT: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 64px;
+  --spacing-section-lg: 112px;
+  --spacing-page-margin: 24px;
+
+  /* Fonts */
+  --font-display: "IBM Plex Sans Arabic", sans-serif;
+  --font-headline: "IBM Plex Sans Arabic", sans-serif;
+  --font-title: "IBM Plex Sans Arabic", sans-serif;
+  --font-body: "IBM Plex Sans Arabic", sans-serif;
+  --font-label: "IBM Plex Sans Arabic", sans-serif;
+
+  /* Type Scale */
+  --text-display-2xl: 96px;
+  --text-display-2xl--line-height: 1.05;
+  --text-display-2xl--letter-spacing: -0.02em;
+  --text-display-2xl--font-weight: 700;
+
+  --text-display-2xl-mobile: 36px;
+  --text-display-2xl-mobile--line-height: 1.12;
+  --text-display-2xl-mobile--letter-spacing: -0.01em;
+  --text-display-2xl-mobile--font-weight: 700;
+
+  --text-display-xl: 72px;
+  --text-display-xl--line-height: 1.08;
+  --text-display-xl--letter-spacing: -0.02em;
+  --text-display-xl--font-weight: 700;
+
+  --text-display-xl-mobile: 32px;
+  --text-display-xl-mobile--line-height: 1.15;
+  --text-display-xl-mobile--letter-spacing: -0.01em;
+  --text-display-xl-mobile--font-weight: 700;
+
+  --text-display-lg: 56px;
+  --text-display-lg--line-height: 1.12;
+  --text-display-lg--letter-spacing: -0.01em;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 30px;
+  --text-display-lg-mobile--line-height: 1.18;
+  --text-display-lg-mobile--letter-spacing: 0em;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 40px;
+  --text-headline-lg--line-height: 1.2;
+  --text-headline-lg--letter-spacing: 0em;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 1.25;
+  --text-headline-lg-mobile--letter-spacing: 0em;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 32px;
+  --text-headline-md--line-height: 1.25;
+  --text-headline-md--letter-spacing: 0em;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 24px;
+  --text-title-lg--line-height: 1.35;
+  --text-title-lg--letter-spacing: 0em;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 18px;
+  --text-title-md--line-height: 1.4;
+  --text-title-md--letter-spacing: 0em;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 1.65;
+  --text-body-lg--letter-spacing: 0em;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 1.65;
+  --text-body-md--letter-spacing: 0em;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 15px;
+  --text-label-lg--line-height: 1.3;
+  --text-label-lg--letter-spacing: 0em;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 13px;
+  --text-label-md--line-height: 1.3;
+  --text-label-md--letter-spacing: 0em;
+  --text-label-md--font-weight: 500;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 1.3;
+  --text-label-sm--letter-spacing: 0em;
+  --text-label-sm--font-weight: 500;
+
+  /* Transition durations & easings */
+  --transition-duration-state-change: 180ms;
+  --transition-duration-surface-enter: 450ms;
+  --transition-duration-scroll-scrub: 600ms;
+
+  --ease-state-change: cubic-bezier(0.2, 0, 0, 1);
+  --ease-surface-enter: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-scroll-scrub: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Hero horizontal light trails animation */
+@keyframes trailSweep {
+  0% {
+    transform: translateX(35%) scaleX(0.9);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateX(-15%) scaleX(1.15);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(-65%) scaleX(0.9);
+    opacity: 0.35;
+  }
+}
+
+.light-trail {
+  animation: trailSweep 7s ease-in-out infinite;
+}
+
+.light-trail-delay {
+  animation: trailSweep 9s ease-in-out infinite reverse;
+}
+
+/* 3D Curved Gallery Stage */
+.gallery-stage {
+  perspective: 1400px;
+  transform-style: preserve-3d;
+}
+
+.gallery-track {
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gallery-card {
+  backface-visibility: hidden;
+  transition:
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.45s ease,
+    border-color 0.25s ease;
+}
+
+/* Neon Sign Glow */
+.neon-sign {
+  text-shadow:
+    0 0 14px rgba(182, 156, 255, 0.75),
+    0 0 32px rgba(108, 53, 201, 0.85);
+}
+
+/* Outro moving purple light fill inside giant name */
+@keyframes purpleFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.giant-light-text {
+  background: linear-gradient(
+    110deg,
+    #3F008D 0%,
+    #6C35C9 28%,
+    #B69CFF 50%,
+    #F5F3FA 56%,
+    #6C35C9 76%,
+    #3F008D 100%
+  );
+  background-size: 240% 240%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: purpleFlow 5.5s ease-in-out infinite;
+}
+
+/* Skill chips scatter-to-snap */
+.skill-pill {
+  transition:
+    transform 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.6s ease,
+    background-color 0.18s ease,
+    border-color 0.18s ease;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .light-trail,
+  .light-trail-delay,
+  .giant-light-text {
+    animation: none !important;
+  }
+  .gallery-track,
+  .gallery-card,
+  .skill-pill {
+    transition: none !important;
+  }
+}
